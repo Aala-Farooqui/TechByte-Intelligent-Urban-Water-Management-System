@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "area": "Area 1",
+    "time": "07:00",
+    "duration": 30,
+    "pressure": "low",
+    "status": "Low Pressure",
+    "trust": 85
+  },
+  {
+    "id": 2,
+    "area": "Area 2",
+    "time": "08:30",
+    "duration": 0,
+    "pressure": "none",
+    "status": "No Supply",
+    "trust": 92
+  },
+  {
+    "id": 3,
+    "area": "Area 3",
+    "time": "07:45",
+    "duration": 40,
+    "pressure": "high",
+    "status": "Normal",
+    "trust": 78
+  },
+  {
+    "id": 4,
+    "area": "Area 4",
+    "time": "09:00",
+    "duration": 20,
+    "pressure": "low",
+    "status": "Low Pressure",
+    "trust": 80
+  },
+  {
+    "id": 5,
+    "area": "Area 1",
+    "time": "07:15",
+    "duration": 25,
+    "pressure": "medium",
+    "status": "Normal",
+    "trust": 88
+  },
+  {
+    "id": 6,
+    "area": "Area 2",
+    "time": "08:45",
+    "duration": 10,
+    "pressure": "low",
+    "status": "Low Pressure",
+    "trust": 75
+  },
+  {
+    "id": 7,
+    "area": "Area 3",
+    "time": "07:30",
+    "duration": 35,
+    "pressure": "medium",
+    "status": "Normal",
+    "trust": 82
+  },
+  {
+    "id": 8,
+    "area": "Area 4",
+    "time": "09:15",
+    "duration": 0,
+    "pressure": "none",
+    "status": "No Supply",
+    "trust": 90
+  },
+  {
+    "id": 9,
+    "area": "Area 1",
+    "time": "07:50",
+    "duration": 30,
+    "pressure": "low",
+    "status": "Low Pressure",
+    "trust": 87
+  },
+  {
+    "id": 10,
+    "area": "Area 3",
+    "time": "08:10",
+    "duration": 45,
+    "pressure": "high",
+    "status": "Normal",
+    "trust": 84
+  },
+  {
+    "id": 11,
+    "area": "Area 3",
+    "time": "08:00",
+    "duration": 0,
+    "pressure": "none",
+    "trust": 80,
+    "created_at": "2026-03-26T22:29:26.926716"
+  },
+  {
+    "id": 12,
+    "area": "Area 5",
+    "time": "09:00",
+    "pressure": "low",
+    "duration": 0,
+    "trust": 80,
+    "created_at": "2026-03-27T01:14:53.174228"
+  },
+  {
+    "id": 13,
+    "area": "Area 6",
+    "time": "07;00",
+    "pressure": "l",
+    "duration": 0,
+    "trust": 80,
+    "created_at": "2026-03-27T20:45:18.260788",
+    "lat": 19.86280107421053,
+    "lng": 75.33691864867153
+  },
+  {
+    "id": 14,
+    "area": "Area 7",
+    "time": "10;00",
+    "pressure": "low",
+    "duration": 0,
+    "trust": 80,
+    "created_at": "2026-03-28T16:58:12.365072",
+    "lat": 19.864428361504746,
+    "lng": 75.34983575686918
+  }
+]

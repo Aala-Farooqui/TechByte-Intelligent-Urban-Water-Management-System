@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "Reservoir",
+      "type": "source",
+      "capacity": 100,
+      "status": "normal"
+    },
+    {
+      "id": "Tank A",
+      "type": "tank",
+      "capacity": 70,
+      "status": "delayed"
+    },
+    {
+      "id": "Tank B",
+      "type": "tank",
+      "capacity": 60,
+      "status": "normal"
+    },
+    {
+      "id": "Area 1",
+      "type": "area",
+      "demand": 30,
+      "status": "normal"
+    },
+    {
+      "id": "Area 2",
+      "type": "area",
+      "demand": 40,
+      "status": "low"
+    },
+    {
+      "id": "Area 3",
+      "type": "area",
+      "demand": 35,
+      "status": "delayed"
+    },
+    {
+      "id": "Area 4",
+      "type": "area",
+      "demand": 25,
+      "status": "normal"
+    },
+    {
+      "id": "Area 5",
+      "type": "area",
+      "demand": 40,
+      "status": "normal"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Reservoir",
+      "to": "Tank A",
+      "flow": 50,
+      "delay": 5
+    },
+    {
+      "from": "Reservoir",
+      "to": "Tank B",
+      "flow": 50,
+      "delay": 3
+    },
+    {
+      "from": "Tank A",
+      "to": "Area 1",
+      "flow": 20,
+      "delay": 4
+    },
+    {
+      "from": "Tank A",
+      "to": "Area 2",
+      "flow": 25,
+      "delay": 6
+    },
+    {
+      "from": "Tank B",
+      "to": "Area 3",
+      "flow": 30,
+      "delay": 5
+    },
+    {
+      "from": "Tank B",
+      "to": "Area 4",
+      "flow": 20,
+      "delay": 2
+    }
+  ]
+}
